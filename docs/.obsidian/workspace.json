@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "b1d317f54415b541",
+    "type": "split",
+    "children": [
+      {
+        "id": "9e2e9ecd92222901",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "42afe65e0e6f1053",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "icident-research/Data collection and sources.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Data collection and sources"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6f7321c2be0cadfc",
+    "type": "split",
+    "children": [
+      {
+        "id": "db7a9d362838a8a3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "25f4cb3b819f7e5c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "e49e3aa6fc190877",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "1ea54a882f5d9302",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 356.5
+  },
+  "right": {
+    "id": "e638e688e1351995",
+    "type": "split",
+    "children": [
+      {
+        "id": "9a98688e6e8cf41e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "134ec9068806eaf9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "e90a80d2b172c521",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "b2eeec711d19f275",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "3a6ea690bead7881",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "fc3f614949fd558d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "42afe65e0e6f1053",
+  "lastOpenFiles": [
+    "icident-research/src/Таблица_(Solar).jpg.png",
+    "icident-research/src/Статистика_по_источникам_угроз_Kaspersky.jpg",
+    "icident-research/src/Статистика_по_всем_угрозам_Kaspersky.jpg",
+    "icident-research/src/Распределение_срабатываний_по_типу_угроз_в_4-м_квартале_2025г_Solar.jpg",
+    "icident-research/src/Распределение_срабатываний_по_типу_угроз_в_4-м_квартале_2024г._Solar.jpg",
+    "icident-research/src/Причины_обращений_пострадавших_компаний.jpg",
+    "icident-research/src/Последствия_атак_злоумышленников_(PTsecurity).jpg",
+    "icident-research/src/Grafic_Kasperski(2).jpg",
+    "icident-research/src/Grafic_Kasperski(1).jpg",
+    "icident-research/Data collection and sources.md",
+    "2026-03-13.md",
+    "Без названия.canvas",
+    "Без названия.base",
+    "Без названия 1.canvas",
+    "Без названия 1.base",
+    "icident-research/src/Последствия_атак_злоумышленников_(PTsecurity.jpg",
+    "icident-research/src/Damir.jpg",
+    "icident-research/src/Не подтверждено 400671.~",
+    "icident-research/src/Не подтверждено 577912.~",
+    "icident-research/src/Не подтверждено 637489.~",
+    "icident-research/src/Не подтверждено 335805.~",
+    "icident-research/src/Не подтверждено 253260.~",
+    "icident-research/src/Не подтверждено 479809.~",
+    "Data collection and sources.md",
+    "Ibx-dfwds.md",
+    "icident-resersdsdsd/src",
+    "icident-resersdsdsd/Новая папка"
+  ]
+}
