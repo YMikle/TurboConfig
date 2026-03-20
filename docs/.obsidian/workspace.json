@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "icident-research/Data collection and sources.md",
+                "file": "legal-position/legal-position.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Data collection and sources"
+              "title": "legal-position"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 356.5
+    "width": 200
   },
   "right": {
     "id": "e638e688e1351995",
@@ -182,6 +182,8 @@
   },
   "active": "42afe65e0e6f1053",
   "lastOpenFiles": [
+    "icident-research/Data collection and sources.md",
+    "legal-position/legal-position.md",
     "icident-research/src/Таблица_(Solar).jpg.png",
     "icident-research/src/Статистика_по_источникам_угроз_Kaspersky.jpg",
     "icident-research/src/Статистика_по_всем_угрозам_Kaspersky.jpg",
@@ -191,14 +193,12 @@
     "icident-research/src/Последствия_атак_злоумышленников_(PTsecurity).jpg",
     "icident-research/src/Grafic_Kasperski(2).jpg",
     "icident-research/src/Grafic_Kasperski(1).jpg",
-    "icident-research/Data collection and sources.md",
     "2026-03-13.md",
     "Без названия.canvas",
     "Без названия.base",
     "Без названия 1.canvas",
     "Без названия 1.base",
     "icident-research/src/Последствия_атак_злоумышленников_(PTsecurity.jpg",
-    "icident-research/src/Damir.jpg",
     "icident-research/src/Не подтверждено 400671.~",
     "icident-research/src/Не подтверждено 577912.~",
     "icident-research/src/Не подтверждено 637489.~",
